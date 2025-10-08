@@ -1,36 +1,84 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AimXperience - Entrenador de Puntería
 
-## Getting Started
+Un entrenador de puntería interactivo y responsivo creado con Next.js, React, TypeScript, Tailwind CSS y Framer Motion.
 
-First, run the development server:
+## 🎯 Características
+
+- **Entrenamiento Progresivo**: La dificultad aumenta automáticamente cada 10 segundos
+- **Tipos de Objetivos**:
+  - 🔹 **Normal**: Objetivo básico (+1 punto)
+  - ✦ **Explosivo**: Se divide en 4 mini objetivos (+5 puntos)
+  - ↓ **Lluvia**: Genera 5 objetivos que caen (+3 puntos)
+- **Efectos Visuales**: Animaciones fluidas con Framer Motion y efectos de partículas
+- **Sistema de Puntuación**: Guarda tu mejor récord en localStorage
+- **Diseño Responsivo**: Funciona perfectamente en desktop y móvil
+
+## 🚀 Tecnologías Utilizadas
+
+- **Next.js 15**: Framework de React con App Router
+- **React 19**: Biblioteca de interfaz de usuario
+- **TypeScript**: Tipado estático para JavaScript
+- **Tailwind CSS**: Framework de CSS utilitario
+- **Framer Motion**: Biblioteca de animaciones para React
+- **GSAP**: Animaciones avanzadas (preparado para futuras mejoras)
+
+## 🎮 Cómo Jugar
+
+1. Haz clic en "Comenzar Entrenamiento" en la pantalla de inicio
+2. Apunta y haz clic en los objetivos que aparecen en pantalla
+3. Diferentes tipos de objetivos otorgan diferentes puntuaciones:
+   - Objetivos normales (azul): +1 punto
+   - Objetivos explosivos (amarillo): +5 puntos, se dividen en 4 mini objetivos
+   - Objetivos lluvia (verde): +3 puntos, generan 5 objetivos que caen
+4. La dificultad aumenta progresivamente con más objetivos y mayor velocidad
+5. El juego dura 60 segundos
+6. ¡Intenta superar tu mejor récord!
+
+## 🛠️ Instalación y Desarrollo
 
 ```bash
+# Clonar el repositorio
+git clone [url-del-repositorio]
+
+# Instalar dependencias
+npm install
+
+# Ejecutar en modo desarrollo
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# Construir para producción
+npm run build
+
+# Iniciar servidor de producción
+npm start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 📱 Características Técnicas
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **SSR/SSG**: Renderizado del lado del servidor con Next.js
+- **Animaciones Optimizadas**: Uso de Framer Motion para animaciones fluidas
+- **Gestión de Estado**: React Hooks para manejo de estado local
+- **Persistencia**: LocalStorage para guardar récords
+- **Responsive Design**: Adaptado para todos los tamaños de pantalla
+- **TypeScript**: Código completamente tipado para mejor mantenibilidad
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🎨 Paleta de Colores
 
-## Learn More
+- **Fondo**: Degradados de azul oscuro a púrpura (#0F172A, #1E293B)
+- **Objetivos Normales**: Cian brillante (#38BDF8)
+- **Objetivos Explosivos**: Amarillo neón (#FACC15)
+- **Objetivos Lluvia**: Verde esmeralda (#10B981)
+- **Efectos**: Partículas y brillos con opacidad variable
 
-To learn more about Next.js, take a look at the following resources:
+## 🔮 Futuras Mejoras
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- [ ] Efectos de sonido con use-sound
+- [ ] Más tipos de objetivos y power-ups
+- [ ] Sistema de niveles y logros
+- [ ] Modo multijugador
+- [ ] Estadísticas detalladas de rendimiento
+- [ ] Temas personalizables
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📄 Licencia
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Este proyecto está bajo la Licencia MIT.
